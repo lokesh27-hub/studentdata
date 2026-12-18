@@ -3,7 +3,6 @@ int main(){
     SLL *head=0;
     char op;
     while(1){
-        printf("----------------------\n");
         printf("Student Database Menu:\n");
         printf("----------------------\n");
         printf("a/A: Add new record\nd/D: Delete\ns/S: Display\nm/M: Modify\nv/V: Save File\nt/T: Sort\nl/L: Delete all\nr/R: Reverse\ne/E: Exit\n");
@@ -38,9 +37,9 @@ int main(){
             case 'R':   // Reverse the linked list
                 rev(&head);break; 
             case 'e': 
-            case 'E':   //Exit
+            case 'E':  
                 return 0;
-            default: printf("\033[31;1;4;5mUnknow Option\033[0m\n");
+            default: printf("Unknow Option\n");
         }
     }
     return 0;
